@@ -7,9 +7,14 @@ Core-moonlight.
 
 ## Install
 
-Download the `.vsix` from the [latest GitHub release](https://github.com/tibimunteanu/core/releases/latest),
-then run **Extensions: Install from VSIX...** in VS Code. Select **Core-Codex**
-with **Preferences: Color Theme**. Core is not published to the Marketplace.
+Install or update [Core by TiberiuMunteanu](https://marketplace.visualstudio.com/items?itemName=tiberiu-munteanu.core)
+from the VS Code Marketplace. The extension ID is `tiberiu-munteanu.core`.
+Select **Core-Codex** with **Preferences: Color Theme** (available in version
+0.0.2 and later).
+
+For manual installation, download the `.vsix` from the
+[latest GitHub release](https://github.com/tibimunteanu/core/releases/latest),
+then run **Extensions: Install from VSIX...** in VS Code.
 
 ## Core-Codex
 
