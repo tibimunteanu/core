@@ -23,26 +23,26 @@ colors. ChatGPT's yellow field color is assigned to Core's **Type** category;
 fields and properties use the neutral **Variable** color instead.
 
 Core's categorization is preserved: strings, numbers and booleans share the
-orange **Literal** color. Built-ins/static methods, parameters, namespaces,
-enum members and preprocessors have separate colors instead of sharing the
-function color.
+orange **Literal** color. Built-in functions use a darker mauve related to ordinary functions. Namespaces
+share the yellow Type color, and enum members share the orange Literal color.
+Parameters use a muted sage green that complements the mauve functions.
 
 | Core category | Color |
 | --- | --- |
 | Keyword | `#f8a6c8` |
 | Preprocessor | `#df70df` |
-| Namespace | `#5194ff` |
+| Namespace | `#f9dc78` |
 | Type | `#f9dc78` |
 | Struct (existing C# struct/enum category) | `#36c7a1` |
 | Function | `#b897f4` |
 | Variable / field / property | `#e2e4df` |
-| Enum member | `#b99742` |
+| Enum member | `#f1a275` |
 | Literal | `#f1a275` |
 | Comment | `#858785` |
 | Punctuation | `#b3b5b3` |
-| Parameter | `#70e4ff` |
+| Parameter | `#b3c98a` |
 | Error | `#ff6d76` |
-| Static / Zig built-in | `#96df71` |
+| Static / Zig built-in | `#9678c4` |
 
 The background is `#282928`. Zig primitive types have syntax-only fallbacks;
 custom type names require ZLS semantic highlighting. Enable semantic highlighting

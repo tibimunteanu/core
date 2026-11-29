@@ -24,18 +24,18 @@ const variants: Record<string, Colors> = {
     // ChatGPT's dark Keyword, Function and Literal colors; its field yellow is Type.
     keyword: "#f8a6c8",
     preprocessor: "#df70df",
-    namespace: "#5194ff",
+    namespace: "#f9dc78",
     type: "#f9dc78",
     struct: "#36c7a1",
     function: "#b897f4",
     variable: "#e2e4df",
-    enum: "#b99742",
+    enum: "#f1a275",
     literal: "#f1a275",
     comment: "#858785",
     punctuation: "#b3b5b3",
-    parameter: "#70e4ff",
+    parameter: "#b3c98a",
     error: "#ff6d76",
-    static: "#96df71",
+    static: "#9678c4",
   },
 
   grinch: {

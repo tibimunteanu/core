@@ -125,7 +125,7 @@
         "variable.language.relations.prisma"
       ],
       "settings": {
-        "foreground": "#5194ff"
+        "foreground": "#f9dc78"
       }
     },
     {
@@ -241,7 +241,7 @@
         "support.constant.constant.prisma"
       ],
       "settings": {
-        "foreground": "#b99742"
+        "foreground": "#f1a275"
       }
     },
     {
@@ -437,7 +437,7 @@
         "variable.parameter.jai"
       ],
       "settings": {
-        "foreground": "#70e4ff"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -457,7 +457,7 @@
         "entity.name.namespace"
       ],
       "settings": {
-        "foreground": "#5194ff"
+        "foreground": "#f9dc78"
       }
     },
     {
@@ -466,7 +466,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "#70e4ff"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -475,7 +475,7 @@
         "support.function.builtin.zig"
       ],
       "settings": {
-        "foreground": "#96df71"
+        "foreground": "#9678c4"
       }
     },
     {
@@ -503,12 +503,12 @@
     "keyword": "#f8a6c8",
     "keyword:csharp": "#f8a6c8",
     "macro": "#df70df",
-    "namespace": "#5194ff",
-    "variable.defaultLibrary": "#5194ff",
+    "namespace": "#f9dc78",
+    "variable.defaultLibrary": "#f9dc78",
     "class": "#f9dc78",
     "struct:csharp": "#36c7a1",
     "enum:csharp": "#36c7a1",
-    "enumMember": "#b99742",
+    "enumMember": "#f1a275",
     "constant": "#e2e4df",
     "property": "#e2e4df",
     "field.static:csharp": "#e2e4df",
@@ -521,10 +521,10 @@
     "numberLiteral": "#f1a275",
     "enumMember:csharp": "#f1a275",
     "punctuation": "#b3b5b3",
-    "parameter": "#70e4ff",
+    "parameter": "#b3c98a",
     "errorTag": "#ff6d76",
-    "method.static:csharp": "#96df71",
-    "builtin:zig": "#96df71",
+    "method.static:csharp": "#9678c4",
+    "builtin:zig": "#9678c4",
     "type": "#f9dc78",
     "struct": "#f9dc78",
     "enum": "#f9dc78",

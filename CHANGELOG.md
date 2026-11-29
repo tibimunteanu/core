@@ -2,6 +2,13 @@
 
 All notable changes to the "core" extension will be documented in this file.
 
+## [0.0.3] - 2026-11-29
+
+- Use darker mauve for built-in functions, related to the ordinary function color.
+- Give namespaces the same yellow as types and enum members the same orange as literals.
+- Use a complementary muted sage green for parameter names.
+- Preserve the other Core-Codex colors and the three existing variants.
+
 ## [0.0.2] - 2026-11-29
 
 - Add the generated Core-Codex variant with ChatGPT's exact pink keywords,
