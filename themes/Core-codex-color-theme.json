@@ -125,7 +125,7 @@
         "variable.language.relations.prisma"
       ],
       "settings": {
-        "foreground": "#f9dc78"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -175,7 +175,7 @@
         "meta.type.new.expr"
       ],
       "settings": {
-        "foreground": "#f9dc78"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -190,7 +190,7 @@
         "keyword.other.main.jai"
       ],
       "settings": {
-        "foreground": "#b897f4"
+        "foreground": "#f9dc78"
       }
     },
     {
@@ -437,7 +437,7 @@
         "variable.parameter.jai"
       ],
       "settings": {
-        "foreground": "#b3c98a"
+        "foreground": "#c5a8ff"
       }
     },
     {
@@ -448,7 +448,7 @@
         "keyword.type.c.zig"
       ],
       "settings": {
-        "foreground": "#f9dc78"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -457,7 +457,7 @@
         "entity.name.namespace"
       ],
       "settings": {
-        "foreground": "#f9dc78"
+        "foreground": "#b3c98a"
       }
     },
     {
@@ -466,7 +466,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "#b3c98a"
+        "foreground": "#c5a8ff"
       }
     },
     {
@@ -475,7 +475,7 @@
         "support.function.builtin.zig"
       ],
       "settings": {
-        "foreground": "#9678c4"
+        "foreground": "#d6b95f"
       }
     },
     {
@@ -503,9 +503,9 @@
     "keyword": "#f8a6c8",
     "keyword:csharp": "#f8a6c8",
     "macro": "#df70df",
-    "namespace": "#f9dc78",
-    "variable.defaultLibrary": "#f9dc78",
-    "class": "#f9dc78",
+    "namespace": "#b3c98a",
+    "variable.defaultLibrary": "#b3c98a",
+    "class": "#b3c98a",
     "struct:csharp": "#36c7a1",
     "enum:csharp": "#36c7a1",
     "enumMember": "#f1a275",
@@ -521,17 +521,17 @@
     "numberLiteral": "#f1a275",
     "enumMember:csharp": "#f1a275",
     "punctuation": "#b3b5b3",
-    "parameter": "#b3c98a",
+    "parameter": "#c5a8ff",
     "errorTag": "#ff6d76",
-    "method.static:csharp": "#9678c4",
-    "builtin:zig": "#9678c4",
-    "type": "#f9dc78",
-    "struct": "#f9dc78",
-    "enum": "#f9dc78",
-    "interface": "#f9dc78",
-    "typeParameter": "#f9dc78",
-    "function": "#b897f4",
-    "method": "#b897f4",
+    "method.static:csharp": "#d6b95f",
+    "builtin:zig": "#d6b95f",
+    "type": "#b3c98a",
+    "struct": "#b3c98a",
+    "enum": "#b3c98a",
+    "interface": "#b3c98a",
+    "typeParameter": "#b3c98a",
+    "function": "#f9dc78",
+    "method": "#f9dc78",
     "modifier": "#f8a6c8",
     "string": "#f1a275",
     "number": "#f1a275",

@@ -18,31 +18,30 @@ then run **Extensions: Install from VSIX...** in VS Code.
 
 ## Core-Codex
 
-Core-Codex uses the exact ChatGPT dark snippet keyword, function and literal
-colors. ChatGPT's yellow field color is assigned to Core's **Type** category;
-fields and properties use the neutral **Variable** color instead.
+Core-Codex uses a ChatGPT-inspired palette with pink keywords and orange literals.
+Types and namespaces use sage green; functions use yellow and built-in functions
+use a slightly darker yellow. Parameters use a brighter mauve. Fields and
+properties retain the neutral **Variable** color.
 
 Core's categorization is preserved: strings, numbers and booleans share the
-orange **Literal** color. Built-in functions use a darker mauve related to ordinary functions. Namespaces
-share the yellow Type color, and enum members share the orange Literal color.
-Parameters use a muted sage green that complements the mauve functions.
+orange **Literal** color, as do enum members.
 
 | Core category | Color |
 | --- | --- |
 | Keyword | `#f8a6c8` |
 | Preprocessor | `#df70df` |
-| Namespace | `#f9dc78` |
-| Type | `#f9dc78` |
+| Namespace | `#b3c98a` |
+| Type | `#b3c98a` |
 | Struct (existing C# struct/enum category) | `#36c7a1` |
-| Function | `#b897f4` |
+| Function | `#f9dc78` |
 | Variable / field / property | `#e2e4df` |
 | Enum member | `#f1a275` |
 | Literal | `#f1a275` |
 | Comment | `#858785` |
 | Punctuation | `#b3b5b3` |
-| Parameter | `#b3c98a` |
+| Parameter | `#c5a8ff` |
 | Error | `#ff6d76` |
-| Static / Zig built-in | `#9678c4` |
+| Static / Zig built-in | `#d6b95f` |
 
 The background is `#282928`. Zig primitive types have syntax-only fallbacks;
 custom type names require ZLS semantic highlighting. Enable semantic highlighting

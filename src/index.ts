@@ -21,21 +21,21 @@ type Colors = {
 const variants: Record<string, Colors> = {
   codex: {
     background: "#282928",
-    // ChatGPT's dark Keyword, Function and Literal colors; its field yellow is Type.
+    // ChatGPT-inspired palette with Core's category assignments.
     keyword: "#f8a6c8",
     preprocessor: "#df70df",
-    namespace: "#f9dc78",
-    type: "#f9dc78",
+    namespace: "#b3c98a",
+    type: "#b3c98a",
     struct: "#36c7a1",
-    function: "#b897f4",
+    function: "#f9dc78",
     variable: "#e2e4df",
     enum: "#f1a275",
     literal: "#f1a275",
     comment: "#858785",
     punctuation: "#b3b5b3",
-    parameter: "#b3c98a",
+    parameter: "#c5a8ff",
     error: "#ff6d76",
-    static: "#9678c4",
+    static: "#d6b95f",
   },
 
   grinch: {

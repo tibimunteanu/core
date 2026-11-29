@@ -2,6 +2,12 @@
 
 All notable changes to the "core" extension will be documented in this file.
 
+## [0.0.4] - 2026-11-29
+
+- Use sage green for types and namespaces.
+- Use yellow for functions and slightly darker yellow for built-in functions.
+- Use brighter mauve for parameters.
+
 ## [0.0.3] - 2026-11-29
 
 - Use darker mauve for built-in functions, related to the ordinary function color.
