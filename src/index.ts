@@ -19,6 +19,25 @@ type Colors = {
 };
 
 const variants: Record<string, Colors> = {
+  codex: {
+    background: "#282928",
+    // ChatGPT's dark Keyword, Function and Literal colors; its field yellow is Type.
+    keyword: "#f8a6c8",
+    preprocessor: "#df70df",
+    namespace: "#5194ff",
+    type: "#f9dc78",
+    struct: "#36c7a1",
+    function: "#b897f4",
+    variable: "#e2e4df",
+    enum: "#b99742",
+    literal: "#f1a275",
+    comment: "#858785",
+    punctuation: "#b3b5b3",
+    parameter: "#70e4ff",
+    error: "#ff6d76",
+    static: "#96df71",
+  },
+
   grinch: {
     background: "#1c1d1c",
     keyword: "#7d9da3",
@@ -586,8 +605,67 @@ const getTheme = (colors: Colors) => ({
 fs.mkdirSync("./themes", { recursive: true });
 
 Object.entries(variants).forEach(([name, colors]) => {
+  const theme = getTheme(colors);
+
+  if (name === "codex") {
+    theme.name = "Core-Codex";
+
+    // Keep syntax-only fallbacks consistent with Core's semantic categories.
+    theme.tokenColors.push(
+      {
+        name: "Zig primitive types",
+        scope: ["keyword.type.zig", "keyword.type.integer.zig", "keyword.type.c.zig"],
+        settings: { foreground: colors.type },
+      },
+      {
+        name: "Namespace identifiers",
+        scope: ["entity.name.namespace"],
+        settings: { foreground: colors.namespace },
+      },
+      {
+        name: "Parameters",
+        scope: ["variable.parameter"],
+        settings: { foreground: colors.parameter },
+      },
+      {
+        name: "Zig built-ins",
+        scope: ["support.function.builtin.zig"],
+        settings: { foreground: colors.static },
+      },
+      {
+        name: "Zig errors",
+        scope: ["entity.name.error.zig"],
+        settings: { foreground: colors.error },
+      },
+      {
+        name: "Literal escapes",
+        scope: ["constant.character.escape"],
+        settings: { foreground: colors.literal },
+      }
+    );
+
+    // ZLS and other language servers emit these standard semantic token names.
+    Object.assign(theme.semanticTokenColors, {
+      type: colors.type,
+      class: colors.type,
+      struct: colors.type,
+      enum: colors.type,
+      interface: colors.type,
+      typeParameter: colors.type,
+      function: colors.function,
+      method: colors.function,
+      modifier: colors.keyword,
+      string: colors.literal,
+      number: colors.literal,
+      regexp: colors.literal,
+      escapeSequence: colors.literal,
+      comment: colors.comment,
+      operator: colors.punctuation,
+    });
+  }
+
   fs.writeFileSync(
     `./themes/Core-${name}-color-theme.json`,
-    JSON.stringify(getTheme(colors), null, 2)
+    JSON.stringify(theme, null, 2)
   );
 });
