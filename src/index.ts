@@ -93,6 +93,13 @@ const variants: Record<string, Colors> = {
   },
 };
 
+variants.codez = {
+  ...variants.codex,
+  variable: variants.codex.comment,
+  parameter: variants.codex.variable,
+  comment: variants.codex.variable,
+};
+
 const getTheme = (colors: Colors) => ({
   $schema: "vscode://schemas/color-theme",
   name: "Core",
@@ -607,8 +614,11 @@ fs.mkdirSync("./themes", { recursive: true });
 Object.entries(variants).forEach(([name, colors]) => {
   const theme = getTheme(colors);
 
-  if (name === "codex") {
-    theme.name = "Core-Codex";
+  if (name === "codex" || name === "codez") {
+    theme.name = name === "codez" ? "Core-Codez" : "Core-Codex";
+    if (name === "codez") {
+      theme.colors["editor.foreground"] = colors.variable;
+    }
 
     // Keep syntax-only fallbacks consistent with Core's semantic categories.
     theme.tokenColors.push(

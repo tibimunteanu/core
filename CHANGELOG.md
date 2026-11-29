@@ -2,6 +2,11 @@
 
 All notable changes to the "core" extension will be documented in this file.
 
+## [0.0.6] - 2026-11-29
+
+- Add Core-Codez with gray normal text and variables, plus soft-white parameters and comments.
+- Preserve Core-Codex and the other existing variants.
+
 ## [0.0.5] - 2026-11-29
 
 - Soften parameters to near-white mauve.

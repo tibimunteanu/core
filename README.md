@@ -2,7 +2,7 @@
 
 ## NOT a Christmas tree
 
-Core includes four dark variants: **Core-Codex**, Core-grinch, Core-dusty and
+Core includes five dark variants: **Core-Codex**, **Core-Codez**, Core-grinch, Core-dusty and
 Core-moonlight.
 
 ## Install
@@ -47,6 +47,15 @@ The background is `#282928`. Zig primitive types have syntax-only fallbacks;
 custom type names require ZLS semantic highlighting. Enable semantic highlighting
 and the Zig language extension for the full categorization. Language-specific
 overrides from the original Core categories remain in place.
+
+## Core-Codez
+
+Available in version 0.0.6 and later. Select **Core-Codez** with
+**Preferences: Color Theme**.
+
+Core-Codez inherits Core-Codex's palette and syntax mappings, with gray normal
+text, variables, fields and properties (`#858785`), and soft-white parameters
+and comments (`#e2e4df`). Built-ins retain their gray color.
 
 ## Generate
 
