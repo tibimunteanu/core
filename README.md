@@ -20,7 +20,7 @@ then run **Extensions: Install from VSIX...** in VS Code.
 
 Core-Codex uses a ChatGPT-inspired palette with pink keywords and orange literals.
 Types and namespaces use sage green; functions use yellow and built-in functions
-use a slightly darker yellow. Parameters use a brighter mauve. Fields and
+use the same gray as comments. Parameters use a near-white mauve. Fields and
 properties retain the neutral **Variable** color.
 
 Core's categorization is preserved: strings, numbers and booleans share the
@@ -39,9 +39,9 @@ orange **Literal** color, as do enum members.
 | Literal | `#f1a275` |
 | Comment | `#858785` |
 | Punctuation | `#b3b5b3` |
-| Parameter | `#c5a8ff` |
+| Parameter | `#e6ddf5` |
 | Error | `#ff6d76` |
-| Static / Zig built-in | `#d6b95f` |
+| Static / Zig built-in | `#858785` |
 
 The background is `#282928`. Zig primitive types have syntax-only fallbacks;
 custom type names require ZLS semantic highlighting. Enable semantic highlighting

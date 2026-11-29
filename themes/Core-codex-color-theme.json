@@ -437,7 +437,7 @@
         "variable.parameter.jai"
       ],
       "settings": {
-        "foreground": "#c5a8ff"
+        "foreground": "#e6ddf5"
       }
     },
     {
@@ -466,7 +466,7 @@
         "variable.parameter"
       ],
       "settings": {
-        "foreground": "#c5a8ff"
+        "foreground": "#e6ddf5"
       }
     },
     {
@@ -475,7 +475,7 @@
         "support.function.builtin.zig"
       ],
       "settings": {
-        "foreground": "#d6b95f"
+        "foreground": "#858785"
       }
     },
     {
@@ -521,10 +521,10 @@
     "numberLiteral": "#f1a275",
     "enumMember:csharp": "#f1a275",
     "punctuation": "#b3b5b3",
-    "parameter": "#c5a8ff",
+    "parameter": "#e6ddf5",
     "errorTag": "#ff6d76",
-    "method.static:csharp": "#d6b95f",
-    "builtin:zig": "#d6b95f",
+    "method.static:csharp": "#858785",
+    "builtin:zig": "#858785",
     "type": "#b3c98a",
     "struct": "#b3c98a",
     "enum": "#b3c98a",

@@ -2,6 +2,11 @@
 
 All notable changes to the "core" extension will be documented in this file.
 
+## [0.0.5] - 2026-11-29
+
+- Soften parameters to near-white mauve.
+- Match built-in functions to the comment gray.
+
 ## [0.0.4] - 2026-11-29
 
 - Use sage green for types and namespaces.

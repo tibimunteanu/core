@@ -33,9 +33,9 @@ const variants: Record<string, Colors> = {
     literal: "#f1a275",
     comment: "#858785",
     punctuation: "#b3b5b3",
-    parameter: "#c5a8ff",
+    parameter: "#e6ddf5",
     error: "#ff6d76",
-    static: "#d6b95f",
+    static: "#858785",
   },
 
   grinch: {
